@@ -1,0 +1,11 @@
+{
+  "name": "orvexa-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Orvexa Technologies – Future Skills Education Programme Backend API Scaffold",
+  "scripts": {
+    "dev": "node --watch src/server.mjs",
+    "start": "node src/server.mjs"
+  }
+}
